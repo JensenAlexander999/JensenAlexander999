@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi everyone, I'm JensenAlexander999
 
-<!--
-**JensenAlexander999/JensenAlexander999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Stay curious. Security researcher.
 
-Here are some ideas to get you started:
+> Ctrl+C, Ctrl+V enthusiast. Platform engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I think naming things is the hard part.
+- 💬 Ask me about open source
+- 📍 Based in Berlin, Germany
+- Never far from espresso
+- A firm believer in good documentation
+- Julia, Python & SQL, TypeScript & Next.js, Java, Zig, HTML & CSS, Scala
+- type systems
+- developer tooling
+- CSS
+
+_That's all for now — have a great day._
